@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.ragdoll.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "PlayerMixin",
+    "AbstractClientPlayerMixin",
+    "HumanoidRenderStateMixin",
+    "AvatarRendererMixin",
+    "HumanoidModelMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
