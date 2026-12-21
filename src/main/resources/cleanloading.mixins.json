@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.cleanloading.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LevelLoadingScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
